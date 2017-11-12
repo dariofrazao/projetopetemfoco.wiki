@@ -1,6 +1,6 @@
 Seja Bem vindo a Wiki do Aplicativo PetEmFoco!
 
-<img src="https://github.com/dariofrazao/petemfoco/blob/master/petemfoco.png" width="300" height="300" /> 
+<img src="https://github.com/dariofrazao/projetopetemfoco/blob/master/petemfoco.png" width="300" height="300" /> 
 <p>
 
 O aplicativo foi desenvolvido para a disciplina de Projeto de Desenvolvimento do curso de Bacharelado em Ciência da Computação da UFRPE-UAG. 

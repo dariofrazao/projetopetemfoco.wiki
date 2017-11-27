@@ -20,7 +20,7 @@ A camada _View_ representa os componentes da interface do usuário. Tudo o que s
 
 O controlador é responsável ininicializar e povoar os elementos da _View_. É nesta camada que são processados as requisições. Recebe a entrada dos usuários através da _View_, depois processa os dados do usuário com a ajuda do _Model_ e passa os resultados para a _View_. Normalmente, ele atua como um intermediador entre a _View_ e o _Model_. 
 
-![Diagrama do Padrão MVC](https://github.com/dariofrazao/projetopetemfoco/blob/master/MVC.jpg)
+![Diagrama da Arquitetura MVC](https://github.com/dariofrazao/projetopetemfoco/blob/master/Android%20MVC%20Diagram.jpg)
 
 ## Implementação no Android
 

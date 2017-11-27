@@ -1,20 +1,19 @@
 Está página tem por objetivo reunir as boas práticas para o desenvolvimento _**Android**_, para garantir uma melhor legibilidade do código. De maneira geral, um código legível é objetivo, simples e de fácil compreensão, não possui duplicidades, é eficiente e faz apenas o que é proposto. Para auxiliar na busca por este resultado, a seguir serão descritas boas práticas que visam a criação de um código fonte de qualidade. Ele é utilizado pela equipe de desenvolvimento do aplicativo **PetEmFoco** com o propositório de padronizar e manter uma melhor qualidade de código.
 
-## 1. Boas Práticas - JAVA
-Aqui serão descritas as boas práticas gerais para códigos java.
 
-### 1.1 Idioma de desenvolvimento
+
+### Idioma de desenvolvimento
 Todo o código deverá ser desenvolvido em português, salvo o uso de bibliotecas escritas em outro idioma. Esse padrão tem como objetivo facilitar o entendimento do código por todos, já que o português é a língua nativa dos integrantes do grupo.
 
-### 1.2 Indentação do Código
+### Indentação do Código
 O tamanho da indentação será o valor _default_ configurado no Android Studio (4 espaços).
 Ainda em relação à indentação, é importante que todo o código alinhado esteja indentado, assim como as quebras de linhas longas.
 Em relação ao comprimento das linhas, fica definido o comprimento de demarcação do Android Studio (100 caracteres).
 
-### 1.3 Nomes das Classes, Variáveis e Constantes
+### Nomes das Classes, Variáveis e Constantes
 Criar nomes expressivos, que digam exatamente o que o elemento faz ou porque ele existe. 
 
-### 1.4 Convenção de nomeação de Campos
+### Convenção de nomeação de Campos
 Os nomes de campos não públicos e não estáticos começam com **m**:
 ```
 private int mPrivado;
@@ -28,10 +27,13 @@ Os campos finais públicos estáticos  (constantes) são escritos com todas as l
 ```
 public static final int SEGREDO_DA_VIDA_UNIVERSO_E_TUDO_MAIS = 42;
 ```
+Outros campos começam com uma letra minúscula:
+```
+ public int variavelPublica;
+```
 
 
-
-### 1.4 Comentários e Documentação
+### Comentários e Documentação
 
 Toda classe e método público não trivial que você escreve deve conter um comentário Javadoc com pelo menos uma frase descrevendo o que a classe ou o método faz. Esta frase deve começar com um verbo descritivo de terceira pessoa.
 ```
@@ -49,10 +51,11 @@ Toda classe e método público não trivial que você escreve deve conter um com
     }
 ```
 Lembrando que o nome e o conteúdo de um método devem tornar o uso dos comentários desnecessários
-### 1.5 Escrita de Métodos
+--------------
+### Escrita de Métodos
 Sempre que  possível, procure escreve métodos pequenos e focados. O método não deve fazer mais do que ele se propõe a fazer. Se um método exceder 40 linhas ou mais, pense se ele pode ser quebrado sem prejudicar a estrutura do programa.
 
-### 1.5 Declaração de Variáveis
+### Declaração de Variáveis
 Declare as variáveis na parte superior do arquivo ou imediatamente antes do método que a utiliza.
 
 As variáveis ​​locais devem ser declaradas no ponto em que são usadas pela primeira vez. Todas as declarações de variável local devem conter um inicializador.
@@ -68,7 +71,7 @@ for (Iterator i = c.iterator(); i.hasNext(); ) {
 }
 ```
 
-### 1.6 Utilização de Chaves
+### Utilização de Chaves
 Procure sempre utilizar chaves para indicar blocos de código.
 ```
 class MinhaClasse {

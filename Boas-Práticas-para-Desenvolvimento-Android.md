@@ -1,21 +1,25 @@
-Está página tem por objetivo reunir as boas práticas para o desenvolvimento _**Android**_, para garantir uma melhor legibilidade do código. De maneira geral, um código legível é objetivo, simples e de fácil compreensão, não possui duplicidades, é eficiente e faz apenas o que é proposto. Para auxiliar na busca por este resultado, a seguir serão descritas boas práticas que visam a criação de um código fonte de qualidade. Ele é utilizado pela equipe de desenvolvimento do aplicativo **PetEmFoco** com o propositório de padronizar e manter uma melhor qualidade de código.
+Esta página tem por objetivo reunir as boas práticas para o desenvolvimento _**Android**_, para garantir uma melhor legibilidade do código. De maneira geral, um código legível é objetivo, simples e de fácil compreensão, não possui duplicidades, é eficiente e faz apenas o que é proposto. Para auxiliar na busca por este resultado, a seguir serão descritas boas práticas que visam a criação de um código fonte de qualidade. Ele é utilizado pela equipe de desenvolvimento do aplicativo **PetEmFoco** com o propositório de padronizar e manter uma melhor qualidade de código.
 
 Grande parte deste material é baseado nos padrões da plataforma Android, descritos no [Android Open Source Project Code Style](https://source.android.com/setup/code-style)
 
 
 
 ### Idioma de desenvolvimento
+--------------
 Todo o código deverá ser desenvolvido em português, salvo o uso de bibliotecas escritas em outro idioma e padrões de escrita de alguns arquivos descritos logo abixo. Esse padrão tem como objetivo facilitar o entendimento do código por todos, já que o português é a língua nativa dos integrantes do grupo.
 
 ### Indentação do Código
+--------------
 O tamanho da indentação será o valor _default_ configurado no Android Studio (4 espaços).
 Ainda em relação à indentação, é importante que todo o código alinhado esteja indentado, assim como as quebras de linhas longas.
 Em relação ao comprimento das linhas, fica definido o comprimento de demarcação do Android Studio (100 caracteres).
 
 ### Nomes das Classes, Variáveis e Constantes
+--------------
 Criar nomes expressivos, que digam exatamente o que o elemento faz ou porque ele existe. 
 
 ### Convenção de nomeação de Campos
+--------------
 Os nomes de campos não públicos e não estáticos começam com **m**:
 ```
 private int mPrivado;
@@ -36,7 +40,7 @@ Outros campos começam com uma letra minúscula:
 
 
 ### Comentários e Documentação
-
+--------------
 Toda classe e método público não trivial que você escreve deve conter um comentário Javadoc com pelo menos uma frase descrevendo o que a classe ou o método faz. Esta frase deve começar com um verbo descritivo de terceira pessoa.
 ```
    /**
@@ -53,11 +57,13 @@ Toda classe e método público não trivial que você escreve deve conter um com
     }
 ```
 Lembrando que o nome e o conteúdo de um método devem tornar o uso dos comentários desnecessários
---------------
+
 ### Escrita de Métodos
+--------------
 Sempre que  possível, procure escreve métodos pequenos e focados. O método não deve fazer mais do que ele se propõe a fazer. Se um método exceder 40 linhas ou mais, pense se ele pode ser quebrado sem prejudicar a estrutura do programa.
 
 ### Declaração de Variáveis
+--------------
 Declare as variáveis na parte superior do arquivo ou imediatamente antes do método que a utiliza.
 
 As variáveis ​​locais devem ser declaradas no ponto em que são usadas pela primeira vez. Todas as declarações de variável local devem conter um inicializador.
@@ -74,6 +80,7 @@ for (Iterator i = c.iterator(); i.hasNext(); ) {
 ```
 
 ### Utilização de Chaves
+--------------
 Procure sempre utilizar chaves para indicar blocos de código.
 ```
 class MinhaClasse {
@@ -103,7 +110,7 @@ if(condicao)
 ```
 
 ### Utilização de Anotações
-
+--------------
 
 Quando as anotações são aplicadas a uma classe, método ou construtor, eles são listados após o bloco de documentação e devem aparecer como uma anotação por linha
 
@@ -122,7 +129,7 @@ DataManager dataManager;
 
 
 ### Nomeação de Pacotes
-
+--------------
 O nome do pacote principal deve ser nomeado como o seguinte padrão:
 `com.<nome da empresa ou entidade>.<nome do projeto>` e.g. br.com.exemplo.projetox
 
@@ -139,12 +146,13 @@ O nome do pacote principal deve ser nomeado como o seguinte padrão:
 | `utils`              | Contém todas as classes de auxilio e utilidades           |
 
 ### Nomeação de Classes
+--------------
 Nomes de Classes são escritas no padrão [CamelCase](https://pt.wikipedia.org/wiki/CamelCase)
 Para classes que estendem um componente Android, o nome da classe deve terminar com o nome do componente; por exemplo: `SignInActivity`, `SignInFragment`, `ImageUploaderService`, `ChangePasswordDialog`.
 
 
 #### Arquivos de Layout 
-
+--------------
 Os arquivos de layout devem corresponder ao nome dos componentes do Android para os quais eles se destinam, iniciando o nome com o tipo do componente. 
  Por exemplo se criarmos um layout para a classe `EntrarActivity`, o nome do arquivo de layout deve ser `activity_entrar.xml`.
 
@@ -194,7 +202,7 @@ Esta é uma __má prática__ :
 ```
 
 ### Nomeando identificadores no Layout XML /  Declaração de Variáveis de Elementos de Exibição 
-
+--------------
 Quando for criar identificadores nos arquivos de layout ou declarar variáveis do tipo de elementos de exibição, sempre tome o acrônimo do elemento, por exemplo, TextView = tv.
 
 | Elemento         | Acrônimo  | Exemplo           |
@@ -208,7 +216,7 @@ Quando for criar identificadores nos arquivos de layout ou declarar variáveis d
 | `ListView`       | `lv`      | `lvLista`         |
 
 ### strings.xml
-
+--------------
 Os nomes das strings começam com um prefixo que identifica a seção a que pertencem.
 
 

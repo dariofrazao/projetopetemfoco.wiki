@@ -1,5 +1,7 @@
 Está página tem por objetivo reunir as boas práticas para o desenvolvimento _**Android**_, para garantir uma melhor legibilidade do código. De maneira geral, um código legível é objetivo, simples e de fácil compreensão, não possui duplicidades, é eficiente e faz apenas o que é proposto. Para auxiliar na busca por este resultado, a seguir serão descritas boas práticas que visam a criação de um código fonte de qualidade. Ele é utilizado pela equipe de desenvolvimento do aplicativo **PetEmFoco** com o propositório de padronizar e manter uma melhor qualidade de código.
 
+Grande parte deste material é baseado nos padrões da plataforma Android, descritos no [Android Open Source Project Code Style](https://source.android.com/setup/code-style)
+
 
 
 ### Idioma de desenvolvimento

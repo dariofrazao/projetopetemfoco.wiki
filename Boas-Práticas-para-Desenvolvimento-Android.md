@@ -3,7 +3,7 @@ Está página tem por objetivo reunir as boas práticas para o desenvolvimento _
 
 
 ### Idioma de desenvolvimento
-Todo o código deverá ser desenvolvido em português, salvo o uso de bibliotecas escritas em outro idioma. Esse padrão tem como objetivo facilitar o entendimento do código por todos, já que o português é a língua nativa dos integrantes do grupo.
+Todo o código deverá ser desenvolvido em português, salvo o uso de bibliotecas escritas em outro idioma e padrões de escrita de alguns arquivos descritos logo abixo. Esse padrão tem como objetivo facilitar o entendimento do código por todos, já que o português é a língua nativa dos integrantes do grupo.
 
 ### Indentação do Código
 O tamanho da indentação será o valor _default_ configurado no Android Studio (4 espaços).

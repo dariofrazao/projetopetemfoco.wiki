@@ -203,7 +203,7 @@ Esta é uma __má prática__ :
 
 ### Nomeando identificadores no Layout XML /  Declaração de Variáveis de Elementos de Exibição 
 --------------
-Quando for criar identificadores nos arquivos de layout ou declarar variáveis do tipo de elementos de exibição, sempre tome o acrônimo do elemento, por exemplo, TextView = tv.
+Quando for criar identificadores nos arquivos de layout ou declarar variáveis do tipo de elementos de exibição, sempre tome o acrônimo do elemento como prefixo do identificador ou do nome da variável, por exemplo, TextView = tv.
 
 | Elemento         | Acrônimo  | Exemplo           |
 | ---------------- | --------- | ----------------- |

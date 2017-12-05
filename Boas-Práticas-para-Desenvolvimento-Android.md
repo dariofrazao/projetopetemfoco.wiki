@@ -56,11 +56,11 @@ Toda classe e método público não trivial que você escreve deve conter um com
         org.apache.commons.io.FileUtils.copyFile(from, to);
     }
 ```
-Lembrando que o nome e o conteúdo de um método devem tornar o uso dos comentários desnecessários
+Lembrando que o nome e o conteúdo de um método devem tornar o uso dos comentários desnecessário.
 
 ### Escrita de Métodos
 --------------
-Sempre que  possível, procure escreve métodos pequenos e focados. O método não deve fazer mais do que ele se propõe a fazer. Se um método exceder 40 linhas ou mais, pense se ele pode ser quebrado sem prejudicar a estrutura do programa.
+Sempre que  possível, procure escrever métodos pequenos e focados. O método não deve fazer mais do que ele se propõe a fazer. Se um método exceder 40 linhas ou mais, pense se ele pode ser quebrado em outro(s) métodos sem prejudicar a estrutura do programa.
 
 ### Declaração de Variáveis
 --------------
@@ -94,7 +94,7 @@ class MinhaClasse {
 }
 ```
 
-Caso a estrutura condicional (condição e corpo) cabem em uma mesma linha, você pode (mas não é obrigado a faze-lo) colocar tudo em uma linha.
+Caso a estrutura condicional (condição e corpo) caibam em uma mesma linha, você pode (mas não é obrigado a faze-lo) colocar tudo em uma linha.
 Estes códigos serão aceitáveis:
 ```
 if(condicao){
@@ -162,11 +162,11 @@ Os arquivos de layout devem corresponder ao nome dos componentes do Android para
 | Fragment          | `EntrarFragment`           | `fragment_entrar.xml`         |
 | Dialog            | `MudarSenhaDialog`         | `dialog_mudar_senha.xml`      |
 | AdapterView item  | ---                        | `item_pessoa.xml`             |
-| Partial layout    | ---                        | `partial_status.xml`          |
+| Content layout    | ---                        | `Content_status.xml`          |
 
 Um caso ligeiramente diferente é quando criamos um layout que será inflado por um `Adapter`, por exemplo, para preencher um ` ListView`. Nesse caso, o nome do layout deve começar com `item_`.
 
-Veja que existem casos em que essas regras não serão possíveis de aplicar. Por exemplo, ao criar arquivos de layout que se destinam a fazer parte de outros layouts. Neste caso, você deve usar o prefixo `partial_`.
+Veja que existem casos em que essas regras não serão possíveis de aplicar. Por exemplo, ao criar arquivos de layout que se destinam a fazer parte de outros layouts. Neste caso, você deve usar o prefixo `content_`.
 
 ### Arquivos de Definição de Valores
 Arquivos de recursos na pasta `res\values` são definidos no __plural__

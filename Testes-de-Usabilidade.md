@@ -5,3 +5,8 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
 
   * [Vídeos](https://drive.google.com/open?id=1uUvETqaMJ5oKemkmhJlj2OWr4syrcCYg)
   * [Roteiro e Resultados](https://drive.google.com/open?id=1DdwnTUJ-IjpJ_b5I-MTZZBiD_DoN39hz) 
+
+* Release 2 - Histórias de Usuário: #152261168, #152256756, #152260828, #152261073, #153589257 
+
+  * [Vídeos](https://drive.google.com/open?id=190OEEFXBwSVd_PwZve4ddtiO2X-zKQro)
+  * [Roteiro e Resultados](https://drive.google.com/open?id=12Tww2UBc9XvFrVHR9-gWhIPJiNewx65Q) 

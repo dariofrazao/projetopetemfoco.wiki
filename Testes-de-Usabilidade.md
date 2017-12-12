@@ -9,4 +9,4 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
 * Release 2 - Histórias de Usuário: #153589257, #152261073, #152256756, #152260828
 
   * [Vídeos](https://drive.google.com/open?id=190OEEFXBwSVd_PwZve4ddtiO2X-zKQro)
-  * [Roteiro e Resultados](https://drive.google.com/open?id=12Tww2UBc9XvFrVHR9-gWhIPJiNewx65Q) 
+  * [Roteiro e Resultados](https://drive.google.com/open?id=108WmuSZF26buiWYSXa-mFo735h66aB1W) 

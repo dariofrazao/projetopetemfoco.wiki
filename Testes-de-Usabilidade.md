@@ -10,3 +10,8 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
 
   * [Vídeos](https://drive.google.com/open?id=190OEEFXBwSVd_PwZve4ddtiO2X-zKQro)
   * [Roteiro e Resultados](https://drive.google.com/open?id=108WmuSZF26buiWYSXa-mFo735h66aB1W) 
+
+* Release 3 - Histórias de Usuário: 
+
+  * [Vídeos](https://drive.google.com/open?id=1sQDOlqhHNMuI2HKEegUP7Q4Bd_WsgID4)
+  * [Roteiro e Resultados]() 

@@ -14,4 +14,5 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
 * Release 3 - Histórias de Usuário: #152261194, #152261121, #152261812, #152261851, #152261913, #152261563, #152256925, #152257100, #152261308, #154013271, #154069894, #154070189, #154070304, #154070680, #154154868, #154189471, #154189591, #152975222
 
   * [Vídeos](https://drive.google.com/open?id=1sQDOlqhHNMuI2HKEegUP7Q4Bd_WsgID4)
-  * [Roteiro e Resultados]() 
+  * [Roteiro e Resultados](https://drive.google.com/open?id=1cTikyGppq50vhvjieUYI1J7W9tZA1hRA)
+  * [Respostas do formulário](https://drive.google.com/open?id=1XGNf5ewC5ro6u0r9xQ9T8WySgddlTqK1)  

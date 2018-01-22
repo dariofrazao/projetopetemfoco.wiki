@@ -16,3 +16,9 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
   * [Vídeos](https://drive.google.com/open?id=1sQDOlqhHNMuI2HKEegUP7Q4Bd_WsgID4)
   * [Roteiro e Resultados](https://drive.google.com/open?id=1cTikyGppq50vhvjieUYI1J7W9tZA1hRA)
   * [Respostas do formulário](https://drive.google.com/open?id=1XGNf5ewC5ro6u0r9xQ9T8WySgddlTqK1)  
+
+* Release 4 - Histórias de Usuário: 
+
+  * [Vídeos](https://drive.google.com/drive/folders/1Ter0iClSWx-vw_P4hqaMgmSC_ZaB_RAj)
+  * [Roteiro e Resultados](https://drive.google.com/drive/folders/1_LDt9WG42Gdr1FQu_aTeY9sYrzpAovxp)
+  * [Respostas do formulário](https://drive.google.com/drive/folders/19Kd7EGaZ5cRW6dOq7hKRUpG_6-_bZZ5W)  

@@ -27,8 +27,8 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
 * Release 5 - Histórias de Usuário: Histórias de Usuário: #152975143, #152974967, #152261393, #152422612, #152368018, #152975178, #154828338, #154952242, #154828605, #154828351, #154828644, #154828359, #154951453
 
   * [Vídeos](https://drive.google.com/open?id=1t-lgwh8gvHxCL-hbVxahQ9eqdG8BEiDm)
-  * [Roteiro e Resultados](https://drive.google.com/open?id=1Abpy-72wEPG7EMPjRFP1F5rvOwnoH13r)
-  * [Respostas do formulário](https://drive.google.com/open?id=1Abpy-72wEPG7EMPjRFP1F5rvOwnoH13r)  
+  * [Roteiro e Resultados](https://drive.google.com/open?id=10WznhkXGfm-r3Zyt3-dvWbJ4yrosLvxN)
+  * [Respostas do formulário](https://drive.google.com/open?id=18tgQ0t8Rx_PqD1-m_ojtEN_Adegj6oyo)  
 
 
 

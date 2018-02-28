@@ -32,7 +32,7 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
 
 * Release 6 - Histórias de Usuário: #152340555, #152975083, #155563938, #153067728, #155606400, #154982119, #154786397, #152975373, #155534241, #155534274, #155540434, #155002242, #155309062
 
-  * [Vídeos](https://drive.google.com/open?id=1t-lgwh8gvHxCL-hbVxahQ9eqdG8BEiDm)
-  * [Roteiro e Resultados](https://drive.google.com/open?id=10WznhkXGfm-r3Zyt3-dvWbJ4yrosLvxN)
-  * [Respostas do formulário](https://drive.google.com/open?id=18tgQ0t8Rx_PqD1-m_ojtEN_Adegj6oyo)  
+  * [Vídeos](https://drive.google.com/open?id=1J_rAUPg1pTrNgsHWHjDvUi0pQxrjU7bp)
+  * [Roteiro e Resultados](https://drive.google.com/open?id=1tnTegqwPlsIWRfvGvd1ewG-00lMSmobK)
+  * [Respostas do formulário](https://drive.google.com/open?id=1OnmrDQp8T6NdejVlPxxNL1qqxnpo4Pub)  
 
